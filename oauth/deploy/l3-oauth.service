@@ -1,0 +1,15 @@
+[Unit]
+Description=L3 Triage Dashboard (OAuth version)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=l3dash
+WorkingDirectory=/opt/l3-triage-dashboard/oauth
+EnvironmentFile=/etc/l3-oauth.env
+ExecStart=/usr/bin/python3 /opt/l3-triage-dashboard/oauth/server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

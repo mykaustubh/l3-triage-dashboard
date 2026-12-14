@@ -1,0 +1,12 @@
+{
+  "email": "you@lambdatest.com",
+  "settings": {
+    "cloud_id": "lambdatest.atlassian.net",
+    "jql_base": "project = TE",
+    "l3_field_id": "customfield_11102",
+    "customer_type_field_id": "customfield_10881",
+    "pending_status": "Pending RCA",
+    "triaged_status": "Triaged",
+    "history_days": 100
+  }
+}

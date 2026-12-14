@@ -1,0 +1,15 @@
+[Unit]
+Description=L3 Triage Dashboard (token version)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=l3dash
+WorkingDirectory=/opt/l3-triage-dashboard/token
+EnvironmentFile=/etc/l3-token.env
+ExecStart=/usr/bin/python3 /opt/l3-triage-dashboard/token/server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

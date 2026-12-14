@@ -1,0 +1,8 @@
+local/data/
+local/settings.json
+token/data/
+token/config.json
+oauth/data/
+oauth/config.json
+__pycache__/
+.DS_Store
